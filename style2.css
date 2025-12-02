@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+  background-color: antiquewhite;
+}
+body {
+    text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #333;
+  transition: color 0.3s, transform 0.3s;
+  background-color: #333;
+
+}
+
+p {
+    color: #0754a5;     
+  transform: scale(1.1);
+     text-align: center;
+}
+img {
+    height: 200px;
+  border-radius: 10px;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+img:hover {
+  transform: scale(1.1) rotate(3deg); /* crece y gira levemente */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3)
+}
